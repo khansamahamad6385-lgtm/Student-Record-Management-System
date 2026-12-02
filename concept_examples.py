@@ -10,3 +10,11 @@ if __name__ == "__main__":
     print("Average:", calculate_average(marks))
     print("Square of 6:", square(6))
     print("Passing marks:", passing_marks)
+def exception_example():
+    try:
+        number = 10 / 0
+        print(number)
+    except ZeroDivisionError:
+        print("Cannot divide by zero")
+    finally:
+        print("Program execution completed")
