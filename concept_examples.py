@@ -1,4 +1,3 @@
-
 """Examples of functions, parameters, return values, lambda,
 list comprehension and exception handling."""
 
